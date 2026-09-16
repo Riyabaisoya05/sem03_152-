@@ -1,0 +1,66 @@
+<!-- assignment: student management System
+functional requirement : 1. display a list of students
+                        2. add a new student using a form 3. search student by name 4. filter student by branch 5. delete a student 6. show total number of students. 7display "no record found " when appropritw -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Management System</title>
+    <link rel="stylesheet" href="day01.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>Student Management System</h1>
+
+        <div class="form">
+            <input type="text" id="name" placeholder="Please enter your Name:"><br><br>
+            <input type="number" id="id" placeholder="Please enter your Id"><br><br>
+            <select  id="branch" > 
+               <option value=""> choose branch</option>
+                <option value="">CSE</option>
+                <option value="">CSE-DS</option>
+                <option value="">AI/ML</option>
+                <option value="">ECE</option>
+            </select>
+
+            <button onclick="addstudent()">Add Student</button>
+           
+        </div>
+
+        <br>
+
+        <input type="text" id="search"  placeholder="Search by student "  onkeyup="searchstudent()" >
+
+        <select  id="filter"  onchange="filterbranch()">
+             <option value=""> All Branch</option>
+                <option value="">CSE</option>
+                <option value="">CSE-DS</option>
+                <option value="">AI/ML</option>
+                <option value="">ECE</option>
+
+        </select>
+
+        <h3 id="count"></h3>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>ID</th>
+                    <th>NAME</th>
+                    <th>BRANCH</th>
+                </tr>
+            </thead>
+
+            <tbody id="table body"></tbody>
+        </table>
+
+        <p id="norecord"></p>
+
+
+    </div>
+
+</body>
+</html
